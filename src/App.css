@@ -1,0 +1,72 @@
+
+body {
+  font-family: 'Poppins', sans-serif;
+  box-sizing: border-box;
+}
+
+.header {
+  gap: 16%;
+  padding: 15px 0px;
+  background-color: #fff;
+  max-width: 1350px;
+  margin-inline: auto;
+}
+
+.logo {
+  width: 180px;
+  height: 50px;
+}
+
+.tabs {
+  display: flex;
+  border-bottom: 1px solid #e0e0e0;
+  font-family: "Poppins", sans-serif;
+  max-width: 1350px;
+  margin-inline: auto;
+}
+
+.tab {
+  padding: 12px 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  color: #666;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.tab:hover {
+  color: #007bff;
+  background-color: #e9ecef;
+}
+
+.tab.active {
+  color: #007bff;
+  border-bottom-color: #007bff;
+  font-weight: 500;
+}
+
+.tab.active:hover {
+  background-color: #f8f9fa;
+}
+
+.content {
+  padding: 20px;
+}
+
+.tab-content {
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.tab-content h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+.font-neue {
+  font-family: 'Neue Montreal', 'NeueMontreal', 'NeueMontreal-Regular', sans-serif !important;
+}
